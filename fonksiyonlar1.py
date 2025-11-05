@@ -1,0 +1,11 @@
+def ekranayaz(isim):
+    print(isim)
+
+def usal(taban , us):
+    sonuc=taban**us
+    return sonuc
+
+isim="10B"
+ekranayaz(isim)
+print(usal(2 , 3))
+print(pow(2 , 3))
